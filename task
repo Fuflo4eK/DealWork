@@ -11,7 +11,6 @@ typedef struct {
     int year;
 } Date;
 
-// Структура "Товар" согласно Варианту 13
 typedef struct {
     char name[50];      // Наименование
     Date prod_date;     // Дата производства
@@ -73,8 +72,6 @@ void print_all(Product items[], int n) {
         print_product(items[i], i);
     }
 }
-
-// --- Основные функции по заданию ---
 
 // 1. Загрузка данных из текстового файла
 // Формат строки в файле: Наименование;ДД.ММ.ГГГГ;Срок_годности;Цена;Номер_серии
@@ -264,7 +261,6 @@ void save_to_file(Product items[], int n, const char *filename) {
     printf("Данные успешно сохранены в файл '%s'.\n", filename);
 }
 
-// --- Главная функция с меню ---
 int main() {
     // Начальные данные для удобства тестирования
     Product items[MAX_ITEMS] = {
